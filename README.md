@@ -5,7 +5,7 @@ neon: **Shibuya crossing** in Tokyo, the **Bund** in Shanghai and the
 **Shanghai skyline** across the river. It has a deep navy base, cool white text
 and an **electric cyan accent** taken from the Shibuya signs.
 
-![Neon Crossing — the theme's palette in a terminal over the Shibuya crossing wallpaper](screenshot.webp)
+![Neon Crossing — fastfetch and LazyVim over the Shibuya crossing wallpaper](screenshot.webp)
 
 ## The idea
 
