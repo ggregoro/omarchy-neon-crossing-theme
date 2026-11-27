@@ -41,9 +41,9 @@ Folder icons: `Yaru-blue`.
 
 ## Backgrounds
 
-1. `1-shibuya-crossing.jpg`: the Shibuya scramble from above (the default)
-2. `2-shanghai-bund.jpg`: the Bund and Lujiazui at night
-3. `3-shanghai-skyline.jpg`: the Shanghai skyline in mist
+1. [`1-shibuya-crossing.jpg`](backgrounds/1-shibuya-crossing.jpg): the Shibuya scramble from above (the default)
+2. [`2-shanghai-bund.jpg`](backgrounds/2-shanghai-bund.jpg): the Bund and Lujiazui at night
+3. [`3-shanghai-skyline.jpg`](backgrounds/3-shanghai-skyline.jpg): the Shanghai skyline in mist
 
 Cycle them with `Super+Ctrl+Space` or `omarchy theme bg next`.
 
@@ -82,9 +82,9 @@ The three photographs are from [Unsplash](https://unsplash.com/) and are
 used under the [Unsplash License](https://unsplash.com/license). They
 were resized to 3840 px wide for this theme:
 
-- `1-shibuya-crossing.jpg`: photo by **Nicolas Caetano**
-- `2-shanghai-bund.jpg`: photo by **François Hoang**
-- `3-shanghai-skyline.jpg`: photo by **Hyunwon Jang**
+- [`1-shibuya-crossing.jpg`](backgrounds/1-shibuya-crossing.jpg): photo by **Nicolas Caetano**
+- [`2-shanghai-bund.jpg`](backgrounds/2-shanghai-bund.jpg): photo by **François Hoang**
+- [`3-shanghai-skyline.jpg`](backgrounds/3-shanghai-skyline.jpg): photo by **Hyunwon Jang**
 
 The theme files (`colors.toml`, `icons.theme` and this README) are MIT-licensed;
 see `LICENSE`. The photographs are not covered by that license.
