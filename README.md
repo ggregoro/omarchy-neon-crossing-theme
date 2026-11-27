@@ -82,9 +82,9 @@ The three photographs are from [Unsplash](https://unsplash.com/) and are
 used under the [Unsplash License](https://unsplash.com/license). They
 were resized to 3840 px wide for this theme:
 
-- [`1-shibuya-crossing.jpg`](backgrounds/1-shibuya-crossing.jpg): photo by **Nicolas Caetano**
-- [`2-shanghai-bund.jpg`](backgrounds/2-shanghai-bund.jpg): photo by **François Hoang**
-- [`3-shanghai-skyline.jpg`](backgrounds/3-shanghai-skyline.jpg): photo by **Hyunwon Jang**
+- [`1-shibuya-crossing.jpg`](backgrounds/1-shibuya-crossing.jpg): photo by [Nicolas Caetano on Unsplash](https://unsplash.com/photos/YBtULi9OAWs)
+- [`2-shanghai-bund.jpg`](backgrounds/2-shanghai-bund.jpg): photo by [François Hoang on Unsplash](https://unsplash.com/photos/high-angle-photography-of-city-during-nighttime-MFYlCoSm-0o)
+- [`3-shanghai-skyline.jpg`](backgrounds/3-shanghai-skyline.jpg): photo by [Hyunwon Jang on Unsplash](https://unsplash.com/photos/bIkRZwv7CZg)
 
 The theme files (`colors.toml`, `icons.theme` and this README) are MIT-licensed;
 see `LICENSE`. The photographs are not covered by that license.
