@@ -1,0 +1,40 @@
+# Neon Crossing — an Omarchy theme.
+# Night cities in neon: a deep navy base taken from the three bundled
+# photographs (Shibuya crossing, the Shanghai Bund, the Shanghai skyline),
+# an electric cyan accent from Shibuya's signs, and ANSI colours drawn
+# from the neon in the photos (pink-red, magenta, blue, cyan, amber).
+# The photos have no green, so green is a mint that still separates
+# diffs and git output.
+
+mode = "dark"
+
+accent = "#32a9e5"
+selection = "#2a3458"
+muted = "#7a7f9e"
+
+background = "#0b0c1c"
+dark_background = "#090a17"
+darker_background = "#070812"
+lighter_background = "#1c2238"
+
+foreground = "#dcdcf0"
+dark_foreground = "#5c6388"
+light_foreground = "#e8e8f6"
+bright_foreground = "#f4f4ff"
+
+# --- ANSI palette from the neon in the photos ---
+red = "#e8506e"
+yellow = "#e5a44b"
+orange = "#ff8a4c"
+green = "#7fd6a6"
+cyan = "#32a9e5"
+blue = "#6b8cf5"
+magenta = "#c86bd8"
+brown = "#b08a6a"
+
+bright_red = "#ff6f8a"
+bright_yellow = "#f5bf6e"
+bright_green = "#9ee8bd"
+bright_cyan = "#6cc6f2"
+bright_blue = "#8ea8ff"
+bright_magenta = "#dd8eea"
